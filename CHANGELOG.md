@@ -2,6 +2,18 @@
 
 Releases are cut on Sundays when the week changed the tools. Versions follow semantic versioning: a new tool or option is a minor bump, a fix is a patch.
 
+## 0.4.0, 2026-10-11
+
+### Added
+
+- `funnel` for BI analysts: step conversion with Wilson intervals from a step-count CSV or an event log, and the step that leaks most. Blank counts are skipped and reported, rising counts are refused.
+- `kano` for product managers: Kano category per feature from paired survey answers, using the standard 5 by 5 table. Ties are reported and never broken silently, and close calls and small samples are flagged.
+
+### Changed
+
+- `market-size` takes segments whose totals add, and labels TAM, SAM and SOM in the output.
+- `ab-test` takes several variants and applies a Holm correction, saying which survive.
+
 ## 0.3.0, 2026-10-04
 
 ### Added

@@ -55,6 +55,9 @@ The order inside a section is the priority. Extending a tool that people already
 - [ ] BI-13 | extend | funnel: per-segment comparison | S
   - why: Plane's funnel guide for product managers says segmenting shows which users struggle at a step (https://plane.so/blog/conversion-funnel-analysis-for-product-managers-how-to-spot-drop-offs, checked 2026-10-02). Needs BI-02 first.
   - done when: a segment column splits the funnel, the step where two segments differ most is named with a significance check, tests.
+- [ ] BI-14 | extend | funnel: time window per step | S
+  - why: a funnel that counts a step whenever it happens, even months later, overstates conversion. Quadratic's funnel guide covers signup to activation within a window (https://www.quadratichq.com/blog/funnel-analysis-from-signup-to-activation-and-beyond, seen in a search summary 2026-10-05, page not opened).
+  - done when: the page is read and the definition checked, `--window DAYS` counts a user at a step only if it falls within that many days of their first step in an event log, tests check a hand-worked case, and the docs say how it differs from the default.
 
 ## consulting
 
@@ -91,6 +94,9 @@ The order inside a section is the priority. Extending a tool that people already
 - [ ] CO-11 | extend | unit-economics: weight by segment and let churn fall over time | M
   - why: SMB and enterprise customers churn differently, so one blended LTV misleads. The model also assumes one flat churn rate. Found in a SaaS unit economics guide (https://www.fiscallion.io/blog/saas-unit-economics), checked 2026-09-29.
   - done when: the JSON model accepts segments with their own inputs and a mix, the output shows each segment and the weighted total, an optional churn curve replaces the flat rate, tests check a two-segment case worked by hand.
+- [ ] CO-12 | extend | market-size: SAM and SOM built per segment | M
+  - why: a single share applied to the total TAM hides that segments are reached differently. Raised in a Fluvio Marketing piece (https://www.fluviomarketing.com/blog-summary/approaching-tam-sam-som-sizing-as-strategy-not-theater, seen in a search summary 2026-10-06, page not opened).
+  - done when: the page is read, each segment can carry its own serviceable and obtainable share, totals still reconcile, the old single-share models behave as before, tests check a two-segment case by hand.
 
 ## marketing
 
@@ -130,6 +136,9 @@ The order inside a section is the priority. Extending a tool that people already
 - [ ] MK-12 | extend | srm: a sequential test for daily looks | M
   - why: `srm --daily` repeats a chi-square check and so raises the false alarm rate, as its docs say. Nie et al. propose sequential analysis for this (https://arxiv.org/abs/2208.07766, checked 2026-09-30). Only the abstract has been read.
   - done when: the paper's method is read in full, a sequential option is added with its false alarm rate shown by simulation in a test, and the docs state what is and is not the same as Optimizely's detector.
+- [ ] MK-13 | extend | ab-test: many metrics with Benjamini-Hochberg | M
+  - why: Holm now covers several variants, but a test read on many metrics has the same false-winner problem. Statsig compares correction methods (https://statsig.com/blog/multiple-comparison-corrections-in-a-b, seen in a search summary 2026-10-07, page not opened).
+  - done when: the page is read, a metrics family or a Benjamini-Hochberg option is added with the choice between Holm and BH explained in the docs, tests check adjusted p-values against a hand-worked set.
 
 ## product
 
@@ -169,6 +178,9 @@ The order inside a section is the priority. Extending a tool that people already
 - [ ] PM-12 | extend | nps: adjusted-Wald interval option | S
   - why: the tool uses the plain Wald interval, which MeasuringU says is not the recommended method (same page, checked 2026-10-01). The page does not state the constants.
   - done when: a source that states the adjustment is found and linked, `--adjusted` uses it, tests check one interval worked by hand, and the docs limitation is updated.
+- [ ] PM-13 | extend | kano: bootstrap interval on the category share | M
+  - why: the Kano critique says categories are unstable below about 200 respondents (https://conjointly.com/blog/criticism-of-kano-model, read 2026-10-08). The tool warns under 30 replies but shows no spread.
+  - done when: `--bootstrap N` with a fixed seed resamples respondents and reports how often each feature keeps its category, tests check a unanimous case and a split case, and the docs state the method.
 
 ## notes
 
