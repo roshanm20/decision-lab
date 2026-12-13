@@ -15,6 +15,7 @@ TOOL_MODULES = [
     "decisionlab.consulting.unit_economics",
     "decisionlab.bi.cohort",
     "decisionlab.bi.funnel",
+    "decisionlab.bi.stickiness",
     "decisionlab.marketing.ab_test",
     "decisionlab.marketing.srm",
     "decisionlab.product.rice",

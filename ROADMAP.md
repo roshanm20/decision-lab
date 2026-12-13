@@ -31,7 +31,7 @@ The order inside a section is the priority. Extending a tool that people already
 - [ ] BI-05 | new | anomaly: flag unusual days in a KPI series | M
   - why: dashboards show every wiggle, and teams either chase noise or miss the real break.
   - done when: robust z-score (median and MAD) with day-of-week adjustment on a date,value CSV, flags and explains each anomaly, tests on a synthetic series with planted anomalies.
-- [ ] BI-06 | new | stickiness: DAU, WAU, MAU and DAU over MAU counted correctly | S
+- [x] BI-06 | new | stickiness: DAU, WAU, MAU and DAU over MAU counted correctly | S
   - why: the 21 September note showed that summing daily uniques overstates reach. This makes the correct count a one-line command.
   - done when: takes an events CSV (user, date), counts distinct users per window correctly, reports the ratios, has tests, links to the note.
 - [ ] BI-07 | new | baseline-forecast: the forecast any model has to beat | M

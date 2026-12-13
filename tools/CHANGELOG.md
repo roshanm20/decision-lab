@@ -9,6 +9,10 @@ What changed, and the problem it fixes. One or two lines.
 
 The point of this file is to make improvement visible. A repo of forty one-off scripts is worth less than six tools that got better, but only if the getting better is legible from the outside.
 
+## 2026-12-13  stickiness
+
+Counts distinct users from an events CSV over trailing 1, 7 and 30 calendar days. Repeat visits count once per window, so the monthly count avoids the inflation caused by adding daily counts. Reports the daily and weekly shares of the monthly audience.
+
 ## 2026-10-08  kano
 First version. Kano category per feature from paired present and absent survey answers, using the standard 5 by 5 evaluation table, with counts for all six codes and Better and Worse scores. Ties are reported and never broken silently. Notes flag close calls, features with under 30 replies and many contradictory answers. Standard library only. New example `examples/kano_survey.csv`, illustrative.
 
