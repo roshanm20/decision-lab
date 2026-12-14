@@ -1,6 +1,6 @@
 # Index
 
-10 tools, 226 tests, 5 notes.
+11 tools, 237 tests, 5 notes.
 
 ## Tools
 
@@ -14,6 +14,7 @@
 - [`cohort`](../docs/tools/cohort.md) Monthly cohort retention from a transactions CSV that leaves unreached months blank instead of showing them as zero.
 - [`funnel`](../docs/tools/funnel.md) Step-by-step conversion with confidence intervals from step counts or an event log, naming the step that leaks most.
 - [`stickiness`](../docs/tools/stickiness.md) Counts distinct daily, weekly and monthly active users from an event log, with daily and weekly shares of the monthly audience.
+- [`profile`](../docs/tools/profile.md) Checks row counts, blank cells, duplicate keys, missing dates and unusual numeric values before a CSV feeds a report.
 
 **For marketers**
 

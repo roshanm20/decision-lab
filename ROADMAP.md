@@ -25,7 +25,7 @@ The order inside a section is the priority. Extending a tool that people already
 - [ ] BI-03 | new | metric-sql: metric definitions in YAML turned into SQL | M
   - why: the same metric gets computed three different ways by three analysts. A definition file that generates the SQL settles it.
   - done when: a YAML spec (name, table, numerator, denominator, filters, grain) produces SQL for Postgres and BigQuery, a lint step flags missing edge cases like null handling and time zone, tests pass.
-- [ ] BI-04 | new | profile: the five checks before trusting a table | M
+- [x] BI-04 | new | profile: the five checks before trusting a table | M
   - why: analysts build dashboards on tables with duplicate keys, silent nulls and date gaps, and find out after the numbers are presented.
   - done when: prints row count, null rate by column, duplicate keys, date gaps, and extreme values for a CSV, with a clear pass or warn per check, and tests.
 - [ ] BI-05 | new | anomaly: flag unusual days in a KPI series | M

@@ -1,8 +1,19 @@
-"""Formatting helpers shared by the tools. Standard library only."""
+"""Formatting and parsing helpers shared by the tools. Standard library only."""
 
 from __future__ import annotations
 
+from datetime import date
 from typing import Iterable, Sequence
+
+
+def parse_date(value: str) -> date:
+    try:
+        day = date.fromisoformat(value)
+        if day.isoformat() == value:
+            return day
+    except ValueError:
+        pass
+    raise ValueError(f"expected a YYYY-MM-DD date, got {value!r}")
 
 
 def format_table(headers: Sequence[str], rows: Iterable[Sequence[object]],

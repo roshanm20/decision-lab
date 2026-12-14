@@ -9,6 +9,10 @@ What changed, and the problem it fixes. One or two lines.
 
 The point of this file is to make improvement visible. A repo of forty one-off scripts is worth less than six tools that got better, but only if the getting better is legible from the outside.
 
+## 2026-12-14  profile
+
+Checks CSV shape, blank rates, duplicate keys, gaps in daily coverage and unusually large or small values before the export feeds a report. Supports composite keys and points to the source lines behind warnings.
+
 ## 2026-12-13  stickiness
 
 Counts distinct users from an events CSV over trailing 1, 7 and 30 calendar days. Repeat visits count once per window, so the monthly count avoids the inflation caused by adding daily counts. Reports the daily and weekly shares of the monthly audience.

@@ -9,6 +9,8 @@ from __future__ import annotations
 import csv
 from datetime import date
 
+from decisionlab.common import parse_date
+
 TOOL = {
     "name": "stickiness",
     "persona": "bi",
@@ -18,16 +20,6 @@ TOOL = {
 }
 
 WINDOWS = (("DAU", 1), ("WAU", 7), ("MAU", 30))
-
-
-def parse_date(value: str) -> date:
-    try:
-        day = date.fromisoformat(value)
-        if day.isoformat() == value:
-            return day
-    except ValueError:
-        pass
-    raise ValueError(f"expected a YYYY-MM-DD date, got {value!r}")
 
 
 def read_events(path):
