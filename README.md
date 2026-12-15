@@ -21,12 +21,13 @@ Or without installing, from a clone: `python -m decisionlab list`.
 
 <!-- INDEX:START -->
 
-**11 tools across 4 groups, 237 tests, 5 written notes.**
+**12 tools across 4 groups, 244 tests, 5 written notes.**
 
 **For consultants**
 
 - [`market-size`](docs/tools/market-size.md) Top-down and bottom-up sizing that checks the two agree, ranks the assumptions that matter, and gives a P10 to P90 range.
 - [`unit-economics`](docs/tools/unit-economics.md) CAC, contribution, LTV and payback per customer, with payback that allows for churn and a ranking of which input moves LTV / CAC most.
+- [`case-math`](docs/tools/case-math.md) Generates repeatable interview drills on percentages, growth, break-even and market sizing, with worked answers.
 
 **For BI and analytics**
 

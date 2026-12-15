@@ -9,6 +9,10 @@ What changed, and the problem it fixes. One or two lines.
 
 The point of this file is to make improvement visible. A repo of forty one-off scripts is worth less than six tools that got better, but only if the getting better is legible from the outside.
 
+## 2026-12-15  case-math
+
+Generates percentage, growth, break-even and market-sizing drills for case interviews. A saved seed replays the questions and worked answer key. An optional stopwatch measures the set against a practice time target.
+
 ## 2026-12-14  profile
 
 Checks CSV shape, blank rates, duplicate keys, gaps in daily coverage and unusually large or small values before the export feeds a report. Supports composite keys and points to the source lines behind warnings.
