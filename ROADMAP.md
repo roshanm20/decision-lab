@@ -154,7 +154,7 @@ The order inside a section is the priority. Extending a tool that people already
 - [ ] PM-04 | new | metric-tree: a north star metric tree from YAML | M
   - why: north star metrics get picked without checking that the input metrics actually add up to them.
   - done when: YAML tree in, markdown and Mermaid out, with checks for inputs that cannot move the parent, tests.
-- [ ] PM-05 | new | okr-lint: catch key results that are really tasks | S
+- [x] PM-05 | new | okr-lint: catch key results that are really tasks | S
   - why: "launch feature X" gets written as a key result all the time.
   - done when: an OKR file in, flags for key results with no number, no baseline, or task verbs, tests.
 - [ ] PM-06 | new | sus: System Usability Scale scoring | S

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import csv
 from datetime import date
 from typing import Iterable, Sequence
 
@@ -14,6 +15,32 @@ def parse_date(value: str) -> date:
     except ValueError:
         pass
     raise ValueError(f"expected a YYYY-MM-DD date, got {value!r}")
+
+
+def read_table(path):
+    """Read trimmed CSV cells with source line numbers and report wrong-width rows."""
+    rows, problems = [], []
+    with open(path, newline="", encoding="utf-8-sig") as file:
+        reader = csv.reader(file, strict=True)
+        try:
+            header = [name.strip() for name in next(reader, [])]
+            if not header or "" in header or len(set(header)) != len(header):
+                raise ValueError("CSV needs a header with non-blank, unique column names")
+
+            while True:
+                line = reader.line_num + 1
+                cells = next(reader, None)
+                if cells is None:
+                    break
+                if not cells:
+                    continue
+                if len(cells) != len(header):
+                    problems.append((line, len(cells)))
+                    continue
+                rows.append((line, [cell.strip() for cell in cells]))
+        except csv.Error as exc:
+            raise ValueError(f"line {reader.line_num}: invalid CSV ({exc})") from exc
+    return header, rows, problems
 
 
 def format_table(headers: Sequence[str], rows: Iterable[Sequence[object]],

@@ -9,6 +9,10 @@ What changed, and the problem it fixes. One or two lines.
 
 The point of this file is to make improvement visible. A repo of forty one-off scripts is worth less than six tools that got better, but only if the getting better is legible from the outside.
 
+## 2026-12-17  okr-lint
+
+Checks key results for numeric baselines and targets, consistent percent notation, and task wording. Points to the source lines that need review and can return a failing exit code for use in a script.
+
 ## 2026-12-15  case-math
 
 Generates percentage, growth, break-even and market-sizing drills for case interviews. A saved seed replays the questions and worked answer key. An optional stopwatch measures the set against a practice time target.

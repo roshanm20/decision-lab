@@ -1,6 +1,6 @@
 # Index
 
-12 tools, 244 tests, 5 notes.
+13 tools, 256 tests, 5 notes.
 
 ## Tools
 
@@ -27,6 +27,7 @@
 - [`rice`](../docs/tools/rice.md) Ranks a backlog by RICE and flags which positions depend on a confidence guess being right.
 - [`nps`](../docs/tools/nps.md) Scores NPS from raw 0 to 10 replies, puts an interval on it and tests whether two segments really differ.
 - [`kano`](../docs/tools/kano.md) Turns paired present and absent survey answers into a Kano category per feature, with counts, ties flagged and Better and Worse scores.
+- [`okr-lint`](../docs/tools/okr-lint.md) Flags key results with missing baselines, missing numeric targets, or wording that reads like a task.
 
 ## Notes
 

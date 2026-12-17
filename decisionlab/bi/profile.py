@@ -2,13 +2,12 @@
 
 from __future__ import annotations
 
-import csv
 import math
 from collections import defaultdict
 from datetime import timedelta
 from statistics import quantiles
 
-from decisionlab.common import format_table, parse_date
+from decisionlab.common import format_table, parse_date, read_table
 
 TOOL = {
     "name": "profile",
@@ -17,31 +16,6 @@ TOOL = {
     "summary": "Checks row counts, blank cells, duplicate keys, missing dates and unusual numeric values before a CSV feeds a report.",
     "doc": "docs/tools/profile.md",
 }
-
-
-def read_table(path):
-    rows, problems = [], []
-    with open(path, newline="", encoding="utf-8-sig") as file:
-        reader = csv.reader(file, strict=True)
-        try:
-            header = [name.strip() for name in next(reader, [])]
-            if not header or "" in header or len(set(header)) != len(header):
-                raise ValueError("CSV needs a header with non-blank, unique column names")
-
-            while True:
-                line = reader.line_num + 1
-                cells = next(reader, None)
-                if cells is None:
-                    break
-                if not cells:
-                    continue
-                if len(cells) != len(header):
-                    problems.append((line, len(cells)))
-                    continue
-                rows.append((line, [cell.strip() for cell in cells]))
-        except csv.Error as exc:
-            raise ValueError(f"line {reader.line_num}: invalid CSV ({exc})") from exc
-    return header, rows, problems
 
 
 def status(label, warning, detail):
