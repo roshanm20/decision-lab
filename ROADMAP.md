@@ -192,7 +192,7 @@ Saturday is a writing day. The best notes use one of the tools above on real, so
 - [x] NT-02 | note | Re-check a published A/B test case study with ab-test | M
   - why: many published test wins do not survive their own numbers.
   - done when: a public case with visitor and conversion counts, re-analysed, with a clear verdict on whether its conclusion holds.
-- [ ] NT-03 | note | Teardown of an AI research or competitive intelligence product | M
+- [x] NT-03 | note | Teardown of an AI research or competitive intelligence product | M
   - why: consulting and strategy teams buy these tools, and the category is crowded enough that pricing and moat questions are sharp. Work only from public sources.
   - done when: a teardown in `content/teardowns` meeting STANDARDS.md, with a dated pricing table.
 - [ ] NT-04 | note | Metric definition: activation rate for a B2B analytics product | S

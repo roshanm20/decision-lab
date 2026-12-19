@@ -1,6 +1,6 @@
 # Index
 
-13 tools, 256 tests, 5 notes.
+13 tools, 256 tests, 6 notes.
 
 ## Tools
 
@@ -45,6 +45,8 @@
 
 ### AI product teardowns
 
+- **[Which Perplexity plan fits a weekly competitor brief?](../content/teardowns/2026-12-19-perplexity-competitor-brief.md)** (2026-12-19)  
+  Start with one analyst and public sources, then buy Enterprise seats when shared research controls or measured time savings justify the extra cost.
 - **[Zaigo's AI due diligence for private equity](../content/teardowns/2026-09-22-zaigo-ai-due-diligence.md)** (2026-09-22)  
   Zaigo's technical AI due diligence for PE buyers is a real wedge with a genuine information asymmetry behind it, but it has no defensible moat and its own post-deal upsell puts it on the wrong side of an independence question that PE firms already worry about.
 
