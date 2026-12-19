@@ -1,6 +1,6 @@
 # Index
 
-13 tools, 256 tests, 6 notes.
+14 tools, 269 tests, 6 notes.
 
 ## Tools
 
@@ -21,6 +21,7 @@
 
 - [`ab-test`](../docs/tools/ab-test.md) Sample size before a test, significance after it, and a plain answer on whether a flat result was just underpowered.
 - [`srm`](../docs/tools/srm.md) Checks whether an experiment's traffic actually landed in the split you configured, before you trust anything else it reports.
+- [`gtm-handoff`](../docs/tools/gtm-handoff.md) Replays sales webhooks into SQLite and shows which qualified handoffs are waiting for an account executive.
 
 **For product managers**
 

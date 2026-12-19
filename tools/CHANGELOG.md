@@ -9,6 +9,10 @@ What changed, and the problem it fixes. One or two lines.
 
 The point of this file is to make improvement visible. A repo of forty one-off scripts is worth less than six tools that got better, but only if the getting better is legible from the outside.
 
+## 2026-12-19  gtm-handoff
+
+Receives or replays sales handoff events, keeps retries from creating extra records, and uses SQL to show which owners have overdue handoffs. An acceptance can arrive before its qualification without leaving the handoff open.
+
 ## 2026-12-17  okr-lint
 
 Checks key results for numeric baselines and targets, consistent percent notation, and task wording. Points to the source lines that need review and can return a failing exit code for use in a script.

@@ -1,0 +1,6 @@
+{"event_id":"ev-3b","handoff_id":"h-103","type":"accepted","occurred_at":"2026-12-18T13:00:00Z","example_data":"illustrative"}
+{"event_id":"ev-1a","handoff_id":"h-101","type":"qualified","occurred_at":"2026-12-17T08:00:00Z","account_id":"ac-01","owner_id":"ae-north","example_data":"illustrative"}
+{"event_id":"ev-1a","handoff_id":"h-101","type":"qualified","occurred_at":"2026-12-17T09:00:00+01:00","account_id":"ac-01","owner_id":"ae-north","example_data":"illustrative"}
+{"event_id":"ev-2a","handoff_id":"h-102","type":"qualified","occurred_at":"2026-12-19T08:00:00Z","account_id":"ac-02","owner_id":"ae-west","example_data":"illustrative"}
+{"event_id":"ev-3a","handoff_id":"h-103","type":"qualified","occurred_at":"2026-12-18T11:00:00Z","account_id":"ac-03","owner_id":"ae-north","example_data":"illustrative"}
+{"event_id":"ev-2b","handoff_id":"h-102","type":"accepted","occurred_at":"2026-12-19T15:30:00Z","example_data":"illustrative"}

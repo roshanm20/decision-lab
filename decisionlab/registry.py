@@ -20,6 +20,7 @@ TOOL_MODULES = [
     "decisionlab.bi.profile",
     "decisionlab.marketing.ab_test",
     "decisionlab.marketing.srm",
+    "decisionlab.marketing.gtm_handoff",
     "decisionlab.product.rice",
     "decisionlab.product.nps",
     "decisionlab.product.kano",
