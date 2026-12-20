@@ -1,0 +1,7 @@
+record_id,company_name,domain,email,created_at,owner,example_note
+ac-101,Acme GmbH,https://www.acme.io/contact,sales@acme.io,2024-01-04,ae-north,illustrative
+ac-204,Acme Inc,acme.io,hello@acme.io,2025-03-02,ae-west,illustrative
+ac-305,Acme Ltd,getacme.com,contact@getacme.com,2025-02-10,ae-east,illustrative
+ac-410,Northstar UG,,founder@gmail.com,2025-05-01,ae-central,illustrative
+ac-515,Northstar GmbH,northstar.de,team@northstar.de,2024-06-15,ae-eu,illustrative
+ac-620,Blue River BV,blueriver.eu,hello@blueriver.eu,2025-04-01,ae-south,illustrative

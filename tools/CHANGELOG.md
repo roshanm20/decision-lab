@@ -9,6 +9,10 @@ What changed, and the problem it fixes. One or two lines.
 
 The point of this file is to make improvement visible. A repo of forty one-off scripts is worth less than six tools that got better, but only if the getting better is legible from the outside.
 
+## 2026-12-21  gtm-dedupe
+
+Plans merges on matching business domains and normalised names from CSV or JSONL, keeps the oldest CRM record and owner, and sends conflicts for review. JSON output records each proposed action and rejected row.
+
 ## 2026-12-19  gtm-handoff
 
 Receives or replays sales handoff events, keeps retries from creating extra records, and uses SQL to show which owners have overdue handoffs. An acceptance can arrive before its qualification without leaving the handoff open.
