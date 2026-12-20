@@ -58,6 +58,7 @@
 
 ## Weekly logs
 
+- [Week of 20 December, four new tools and a teardown](../weekly/2026-12-20-week-log.md) (2026-12-20)
 - [Week four log, two new tools, two extended, tests from 161 to 220](../weekly/2026-10-11-week-log.md) (2026-10-11)
 - [Week three log, two new tools, two extended, tests from 98 to 161](../weekly/2026-10-04-week-log.md) (2026-10-04)
 - [Week two log, srm shipped, rice extended, tests from zero to 98](../weekly/2026-09-27-week-log.md) (2026-09-27)

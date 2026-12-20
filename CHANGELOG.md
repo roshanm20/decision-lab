@@ -2,6 +2,21 @@
 
 Releases are cut on Sundays when the week changed the tools. Versions follow semantic versioning: a new tool or option is a minor bump, a fix is a patch.
 
+## 0.5.0, 2026-12-20
+
+### Added
+
+- `stickiness` counts distinct active users over trailing daily, weekly and monthly windows and reports daily and weekly shares of the monthly audience.
+- `profile` checks CSV row counts, missing values, duplicate keys, date gaps and numeric outliers before the data feeds a report.
+- `case-math` gives repeatable, timed interview drills on percentages, growth, break-even and market sizing, with worked answers.
+- `okr-lint` checks draft key results for numeric baselines, numeric targets and wording that reads like a task.
+- `gtm-handoff` accepts or replays synthetic sales handoff webhooks into SQLite, handles retries and out-of-order delivery, and reports overdue handoffs by owner.
+- [Perplexity competitor brief teardown](content/teardowns/2026-12-19-perplexity-competitor-brief.md) compares published prices and sets out a pilot for measuring source accuracy and analyst time.
+
+### Fixed
+
+- The Python 3.9 CI job uses Ubuntu 24.04 so GitHub Actions can install that Python version.
+
 ## 0.4.0, 2026-10-11
 
 ### Added

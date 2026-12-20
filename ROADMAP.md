@@ -207,6 +207,9 @@ Saturday is a writing day. The best notes use one of the tools above on real, so
 - [ ] NT-07 | note | One case worked end to end with three of the tools | M
   - why: shows the tools as a workflow, the way a consultant would actually use them.
   - done when: a note that runs at least three tools on one question, with commands and real output.
+- [ ] NT-08 | note | Metric definition: overdue sales handoffs | S
+  - why: the [handoff queue](docs/tools/gtm-handoff.md) uses elapsed hours and event time, so the count can change after a late delivery. A dashboard needs to make that rule clear to sales reps.
+  - done when: a metric note defines the open queue and its overdue threshold, traces one late acceptance and one exact-threshold case, and states how to handle business hours and historical corrections.
 
 ## needs-roshan
 
