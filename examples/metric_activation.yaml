@@ -1,0 +1,17 @@
+# Illustrative metric definition, not production data.
+name: activation_rate
+table: analytics.signup_events
+entity: user_id
+grain: day
+time_column: occurred_at
+timezone: UTC
+null_policy: exclude
+denominator:
+  column: eligible
+  equals: true
+numerator:
+  column: activated
+  equals: true
+filters:
+  - column: is_test
+    equals: false

@@ -22,7 +22,7 @@ The order inside a section is the priority. Extending a tool that people already
 - [x] BI-02 | new | funnel: step conversion, drop-off and the biggest leak | M
   - why: funnel charts show percentages without saying which drop is actually unusual or how sure we are about it.
   - done when: takes a step-count CSV or an event log, handles missing steps, gives step conversion with confidence intervals, names the biggest leak, has tests and a docs page.
-- [ ] BI-03 | new | metric-sql: metric definitions in YAML turned into SQL | M
+- [x] BI-03 | new | metric-sql: metric definitions in YAML turned into SQL | M
   - why: the same metric gets computed three different ways by three analysts. A definition file that generates the SQL settles it.
   - done when: a YAML spec (name, table, numerator, denominator, filters, grain) produces SQL for Postgres and BigQuery, a lint step flags missing edge cases like null handling and time zone, tests pass.
 - [x] BI-04 | new | profile: the five checks before trusting a table | M

@@ -18,6 +18,7 @@ TOOL_MODULES = [
     "decisionlab.bi.funnel",
     "decisionlab.bi.stickiness",
     "decisionlab.bi.profile",
+    "decisionlab.bi.metric_sql",
     "decisionlab.marketing.ab_test",
     "decisionlab.marketing.srm",
     "decisionlab.marketing.gtm_handoff",
