@@ -1,6 +1,6 @@
 # Index
 
-16 tools, 308 tests, 6 notes.
+17 tools, 321 tests, 6 notes.
 
 ## Tools
 
@@ -9,6 +9,7 @@
 - [`market-size`](../docs/tools/market-size.md) Top-down and bottom-up sizing that checks the two agree, ranks the assumptions that matter, and gives a P10 to P90 range.
 - [`unit-economics`](../docs/tools/unit-economics.md) CAC, contribution, LTV and payback per customer, with payback that allows for churn and a ranking of which input moves LTV / CAC most.
 - [`case-math`](../docs/tools/case-math.md) Generates repeatable interview drills on percentages, growth, break-even and market sizing, with worked answers.
+- [`breakeven`](../docs/tools/breakeven.md) Find the whole units needed to cover fixed costs and test price and cost changes
 
 **For BI and analytics**
 

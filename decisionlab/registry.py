@@ -14,6 +14,7 @@ TOOL_MODULES = [
     "decisionlab.consulting.market_sizing",
     "decisionlab.consulting.unit_economics",
     "decisionlab.consulting.case_math",
+    "decisionlab.consulting.breakeven",
     "decisionlab.bi.cohort",
     "decisionlab.bi.funnel",
     "decisionlab.bi.stickiness",

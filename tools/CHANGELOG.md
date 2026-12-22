@@ -9,6 +9,10 @@ What changed, and the problem it fixes. One or two lines.
 
 The point of this file is to make improvement visible. A repo of forty one-off scripts is worth less than six tools that got better, but only if the getting better is legible from the outside.
 
+## 2026-12-22  breakeven
+
+Calculates minimum whole units to cover fixed costs and shows the effect of price and unit-cost changes. With positive fixed costs, cells with no positive contribution are marked n/a rather than given a misleading target.
+
 ## 2026-12-21  metric-sql
 
 Generates PostgreSQL and BigQuery rate queries from one checked YAML definition. Counts distinct eligible entities, guards an empty denominator, and warns when time zone or null rules are unstated.

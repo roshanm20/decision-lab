@@ -70,7 +70,7 @@ The order inside a section is the priority. Extending a tool that people already
 - [x] CO-03 | new | case-math: mental maths drills for case interviews | S
   - why: case interviews for consulting and IIM panels test fast estimation, and practice material is scattered.
   - done when: generates timed drills (percentages, growth rates, break-even, market sizing steps) with answers and a seed for repeatable sets, tests.
-- [ ] CO-04 | new | breakeven: break-even volume with price and cost sensitivity | S
+- [x] CO-04 | new | breakeven: break-even volume with price and cost sensitivity | S
   - why: "how many do we need to sell" is the first question in half of all cases.
   - done when: fixed cost, price and variable cost in, break-even volume and a price by cost grid out, tests.
 - [ ] CO-05 | new | npv: NPV, IRR and payback for a cash flow with scenarios | S
