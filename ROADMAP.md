@@ -109,7 +109,7 @@ The order inside a section is the priority. Extending a tool that people already
 - [x] MK-02 | extend | ab-test: several variants with a Holm correction | S
   - why: testing four variants at p under 0.05 each gives a false winner far too often.
   - done when: `analyze` accepts several variants, applies Holm, and says which survive, tests.
-- [ ] MK-03 | new | attribution: first touch, last touch, linear and time decay compared | M
+- [x] MK-03 | new | attribution: first touch, last touch, linear and time decay compared | M
   - why: channel budgets move on attribution choices nobody looked at side by side.
   - done when: a touchpoint CSV (user, time, channel, converted) gives credit per channel under four models and shows where the models disagree most, tests.
 - [ ] MK-04 | extend | ab-test: revenue per visitor with a Welch test | M

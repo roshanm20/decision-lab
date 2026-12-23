@@ -1,6 +1,6 @@
 # Index
 
-17 tools, 321 tests, 6 notes.
+18 tools, 333 tests, 6 notes.
 
 ## Tools
 
@@ -25,6 +25,7 @@
 - [`srm`](../docs/tools/srm.md) Checks whether an experiment's traffic actually landed in the split you configured, before you trust anything else it reports.
 - [`gtm-handoff`](../docs/tools/gtm-handoff.md) Replays sales webhooks into SQLite and shows which qualified handoffs are waiting for an account executive.
 - [`gtm-dedupe`](../docs/tools/gtm-dedupe.md) Plan safe account merges and flag lookalikes for review
+- [`attribution`](../docs/tools/attribution.md) Compare first, last, linear and time-decay conversion credit
 
 **For product managers**
 

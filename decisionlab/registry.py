@@ -24,6 +24,7 @@ TOOL_MODULES = [
     "decisionlab.marketing.srm",
     "decisionlab.marketing.gtm_handoff",
     "decisionlab.marketing.gtm_dedupe",
+    "decisionlab.marketing.attribution",
     "decisionlab.product.rice",
     "decisionlab.product.nps",
     "decisionlab.product.kano",
