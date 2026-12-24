@@ -26,6 +26,7 @@ TOOL_MODULES = [
     "decisionlab.marketing.gtm_dedupe",
     "decisionlab.marketing.attribution",
     "decisionlab.product.rice",
+    "decisionlab.product.metric_tree",
     "decisionlab.product.nps",
     "decisionlab.product.kano",
     "decisionlab.product.okr_lint",

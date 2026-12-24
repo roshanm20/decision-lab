@@ -151,7 +151,7 @@ The order inside a section is the priority. Extending a tool that people already
 - [x] PM-03 | new | kano: Kano model classifier for feature surveys | M
   - why: teams build features customers expect as if they were delighters.
   - done when: paired functional and dysfunctional answers in, Kano category per feature with counts out, tests on a worked example.
-- [ ] PM-04 | new | metric-tree: a north star metric tree from YAML | M
+- [x] PM-04 | new | metric-tree: a north star metric tree from YAML | M
   - why: north star metrics get picked without checking that the input metrics actually add up to them.
   - done when: YAML tree in, markdown and Mermaid out, with checks for inputs that cannot move the parent, tests.
 - [x] PM-05 | new | okr-lint: catch key results that are really tasks | S

@@ -1,0 +1,21 @@
+# Illustrative metric tree, not a real product or company.
+root: useful_actions
+nodes:
+  - id: useful_actions
+    op: product
+  - id: active_teams
+    parent: useful_actions
+    op: sum
+  - id: actions_per_team
+    parent: useful_actions
+    value: 5
+  - id: self_serve_teams
+    parent: active_teams
+    value: 80
+  - id: sales_led_teams
+    parent: active_teams
+    value: 20
+  - id: vanity_signups
+    parent: active_teams
+    value: 999
+    weight: 0
