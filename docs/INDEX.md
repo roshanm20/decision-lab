@@ -1,6 +1,6 @@
 # Index
 
-19 tools, 346 tests, 6 notes.
+19 tools, 346 tests, 7 notes.
 
 ## Tools
 
@@ -55,6 +55,11 @@
   Start with one analyst and public sources, then buy Enterprise seats when shared research controls or measured time savings justify the extra cost.
 - **[Zaigo's AI due diligence for private equity](../content/teardowns/2026-09-22-zaigo-ai-due-diligence.md)** (2026-09-22)  
   Zaigo's technical AI due diligence for PE buyers is a real wedge with a genuine information asymmetry behind it, but it has no defensible moat and its own post-deal upsell puts it on the wrong side of an independence question that PE firms already worry about.
+
+### Metric definitions
+
+- **[Activation should count workspaces that reach their own data](../bi/metric-library/2026-12-26-workspace-activation.md)** (2026-12-26)  
+  For an illustrative B2B analytics product, I would count matured new workspaces that run a successful query on customer data, then check whether those workspaces return.
 
 ### Tool write-ups
 
