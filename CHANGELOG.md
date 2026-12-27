@@ -2,6 +2,17 @@
 
 Releases are cut on Sundays when the week changed the tools. Versions follow semantic versioning: a new tool or option is a minor bump, a fix is a patch.
 
+## 0.6.0, 2026-12-27
+
+### Added
+
+- `gtm-dedupe` proposes account merges only when business domain and normalised name agree, and flags uncertain pairs for review.
+- `metric-sql` generates PostgreSQL and BigQuery rate queries from a checked metric definition.
+- `breakeven` finds minimum whole units and shows a price by variable-cost grid.
+- `attribution` compares first, last, linear and time-decay channel credit on the same conversion paths.
+- `metric-tree` checks sum and product relationships, then renders Markdown and Mermaid views.
+- [A proposed account-level activation metric](bi/metric-library/2026-12-26-workspace-activation.md) defines a cohort, time window, SQL and failure cases for an illustrative analytics product.
+
 ## 0.5.0, 2026-12-20
 
 ### Added

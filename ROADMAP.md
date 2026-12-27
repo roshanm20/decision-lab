@@ -210,6 +210,9 @@ Saturday is a writing day. The best notes use one of the tools above on real, so
 - [ ] NT-08 | note | Metric definition: overdue sales handoffs | S
   - why: the [handoff queue](docs/tools/gtm-handoff.md) uses elapsed hours and event time, so the count can change after a late delivery. A dashboard needs to make that rule clear to sales reps.
   - done when: a metric note defines the open queue and its overdue threshold, traces one late acceptance and one exact-threshold case, and states how to handle business hours and historical corrections.
+- [ ] NT-09 | note | First value versus repeat use for an account | S
+  - why: an account can complete an activation event once and never return. Amplitude's activation-event audit recommends checking the candidate against subsequent behaviour (https://amplitude.com/docs/data/data-assistant-user-solutions/activation-event-audit, checked 2026-12-26).
+  - done when: a note compares a proposed account-level first-value event with later repeat use on a clearly labelled illustrative cohort, states the different denominators and limits, and says what evidence would change the event choice.
 
 ## needs-roshan
 
