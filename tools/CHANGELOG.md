@@ -9,6 +9,10 @@ What changed, and the problem it fixes. One or two lines.
 
 The point of this file is to make improvement visible. A repo of forty one-off scripts is worth less than six tools that got better, but only if the getting better is legible from the outside.
 
+## 2026-12-28  anomaly
+
+Flags unusual daily KPI values after subtracting weekday medians. Uses a median absolute deviation score, reports missing dates and rejected rows, and says when zero dispersion makes the score undefined.
+
 ## 2026-12-24  metric-tree
 
 Reads a small YAML metric tree, checks sum and product arithmetic, renders Markdown or Mermaid, and flags inputs whose one-unit increase cannot change the root at the current values.

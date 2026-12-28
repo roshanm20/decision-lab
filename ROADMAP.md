@@ -28,7 +28,7 @@ The order inside a section is the priority. Extending a tool that people already
 - [x] BI-04 | new | profile: the five checks before trusting a table | M
   - why: analysts build dashboards on tables with duplicate keys, silent nulls and date gaps, and find out after the numbers are presented.
   - done when: prints row count, null rate by column, duplicate keys, date gaps, and extreme values for a CSV, with a clear pass or warn per check, and tests.
-- [ ] BI-05 | new | anomaly: flag unusual days in a KPI series | M
+- [x] BI-05 | new | anomaly: flag unusual days in a KPI series | M
   - why: dashboards show every wiggle, and teams either chase noise or miss the real break.
   - done when: robust z-score (median and MAD) with day-of-week adjustment on a date,value CSV, flags and explains each anomaly, tests on a synthetic series with planted anomalies.
 - [x] BI-06 | new | stickiness: DAU, WAU, MAU and DAU over MAU counted correctly | S

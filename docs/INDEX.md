@@ -1,6 +1,6 @@
 # Index
 
-19 tools, 346 tests, 7 notes.
+20 tools, 356 tests, 7 notes.
 
 ## Tools
 
@@ -18,6 +18,7 @@
 - [`stickiness`](../docs/tools/stickiness.md) Counts distinct daily, weekly and monthly active users from an event log, with daily and weekly shares of the monthly audience.
 - [`profile`](../docs/tools/profile.md) Checks row counts, blank cells, duplicate keys, missing dates and unusual numeric values before a CSV feeds a report.
 - [`metric-sql`](../docs/tools/metric-sql.md) Lint a YAML rate definition and generate PostgreSQL or BigQuery SQL
+- [`anomaly`](../docs/tools/anomaly.md) Flag unusual daily values with weekday medians and a robust score
 
 **For marketers**
 
