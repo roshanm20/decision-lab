@@ -73,7 +73,7 @@ The order inside a section is the priority. Extending a tool that people already
 - [x] CO-04 | new | breakeven: break-even volume with price and cost sensitivity | S
   - why: "how many do we need to sell" is the first question in half of all cases.
   - done when: fixed cost, price and variable cost in, break-even volume and a price by cost grid out, tests.
-- [ ] CO-05 | new | npv: NPV, IRR and payback for a cash flow with scenarios | S
+- [x] CO-05 | new | npv: NPV, IRR and payback for a cash flow with scenarios | S
   - why: investment cases need these three numbers side by side, with the discount rate sensitivity shown.
   - done when: CSV of period cash flows, NPV at several rates, IRR by bisection, payback period, tests against known answers.
 - [ ] CO-06 | new | survey-crosstab: cross-tabs with significance flags | M

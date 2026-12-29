@@ -1,6 +1,6 @@
 # Index
 
-20 tools, 356 tests, 7 notes.
+21 tools, 367 tests, 7 notes.
 
 ## Tools
 
@@ -10,6 +10,7 @@
 - [`unit-economics`](../docs/tools/unit-economics.md) CAC, contribution, LTV and payback per customer, with payback that allows for churn and a ranking of which input moves LTV / CAC most.
 - [`case-math`](../docs/tools/case-math.md) Generates repeatable interview drills on percentages, growth, break-even and market sizing, with worked answers.
 - [`breakeven`](../docs/tools/breakeven.md) Find the whole units needed to cover fixed costs and test price and cost changes
+- [`npv`](../docs/tools/npv.md) Compare cash flow value across discount rates and report simple payback
 
 **For BI and analytics**
 

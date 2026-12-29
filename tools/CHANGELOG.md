@@ -9,6 +9,10 @@ What changed, and the problem it fixes. One or two lines.
 
 The point of this file is to make improvement visible. A repo of forty one-off scripts is worth less than six tools that got better, but only if the getting better is legible from the outside.
 
+## 2026-12-29  npv
+
+Compares project cash flows at several discount rates and reports IRR and simple payback. Refuses cash-flow patterns with ambiguous IRR.
+
 ## 2026-12-28  anomaly
 
 Flags unusual daily KPI values after subtracting weekday medians. Uses a median absolute deviation score, reports missing dates and rejected rows, and says when zero dispersion makes the score undefined.
