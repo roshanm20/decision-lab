@@ -21,7 +21,7 @@ Or without installing, from a clone: `python -m decisionlab list`.
 
 <!-- INDEX:START -->
 
-**21 tools across 4 groups, 367 tests, 7 written notes.**
+**22 tools across 4 groups, 372 tests, 7 written notes.**
 
 **For consultants**
 
@@ -46,6 +46,7 @@ Or without installing, from a clone: `python -m decisionlab list`.
 - [`srm`](docs/tools/srm.md) Checks whether an experiment's traffic actually landed in the split you configured, before you trust anything else it reports.
 - [`gtm-handoff`](docs/tools/gtm-handoff.md) Replays sales webhooks into SQLite and shows which qualified handoffs are waiting for an account executive.
 - [`gtm-dedupe`](docs/tools/gtm-dedupe.md) Plan safe account merges and flag lookalikes for review
+- [`utm-audit`](docs/tools/utm-audit.md) Flag missing tags, casing splits and likely campaign typos before reporting
 - [`attribution`](docs/tools/attribution.md) Compare first, last, linear and time-decay conversion credit
 
 **For product managers**

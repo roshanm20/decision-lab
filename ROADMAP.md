@@ -115,7 +115,7 @@ The order inside a section is the priority. Extending a tool that people already
 - [ ] MK-04 | extend | ab-test: revenue per visitor with a Welch test | M
   - why: many tests care about revenue, not conversion, and revenue is heavily skewed.
   - done when: per-visitor values in, Welch t-test and a bootstrap interval out, with a skew warning, tests.
-- [ ] MK-05 | new | utm-audit: find the mess in UTM tags | S
+- [x] MK-05 | new | utm-audit: find the mess in UTM tags | S
   - why: inconsistent UTM tags split one campaign into five rows in every report.
   - done when: a list of URLs in, flags for inconsistent casing, missing medium or source, near duplicate campaign names, and a cleaned mapping out, tests.
 - [ ] MK-06 | new | ltv-cac: LTV to CAC and payback by channel | S
