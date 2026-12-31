@@ -33,6 +33,7 @@ TOOL_MODULES = [
     "decisionlab.product.nps",
     "decisionlab.product.kano",
     "decisionlab.product.okr_lint",
+    "decisionlab.product.sus",
 ]
 
 PERSONAS = {

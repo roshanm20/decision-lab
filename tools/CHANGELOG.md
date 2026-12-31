@@ -9,6 +9,10 @@ What changed, and the problem it fixes. One or two lines.
 
 The point of this file is to make improvement visible. A repo of forty one-off scripts is worth less than six tools that got better, but only if the getting better is legible from the outside.
 
+## 2026-12-31  sus
+
+Scores complete ten-item SUS replies with reverse-keyed even items, a mean, a seeded bootstrap interval and a broad grade band. Reports malformed rows by line.
+
 ## 2026-12-30  utm_audit
 
 Audits campaign URLs for missing UTM fields, inconsistent spelling and likely campaign typos. Prints a cleaned mapping for human review without changing the links.

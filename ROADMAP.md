@@ -157,7 +157,7 @@ The order inside a section is the priority. Extending a tool that people already
 - [x] PM-05 | new | okr-lint: catch key results that are really tasks | S
   - why: "launch feature X" gets written as a key result all the time.
   - done when: an OKR file in, flags for key results with no number, no baseline, or task verbs, tests.
-- [ ] PM-06 | new | sus: System Usability Scale scoring | S
+- [x] PM-06 | new | sus: System Usability Scale scoring | S
   - why: SUS is the standard usability survey and its scoring is easy to get wrong.
   - done when: ten answers per respondent in, scores, mean, interval and the usual grade bands out, tests on known answers.
 - [ ] PM-07 | new | adoption: feature adoption breadth and depth | M
