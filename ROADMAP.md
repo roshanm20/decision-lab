@@ -198,7 +198,7 @@ Saturday is a writing day. The best notes use one of the tools above on real, so
 - [x] NT-04 | note | Metric definition: activation rate for a B2B analytics product | S
   - why: the definition decides the roadmap, and teams rarely write it down.
   - done when: a note in `bi/metric-library` with the formula, edge cases, how it gets gamed, and SQL.
-- [ ] NT-05 | note | Housing finance in India, where an NBFC earns against a bank | M
+- [x] NT-05 | note | Housing finance in India, where an NBFC earns against a bank | M
   - why: a sector note on a sector with public filings to work from.
   - done when: a sector note in `content/sector-notes` with at least four primary sources.
 - [ ] NT-06 | note | Pricing a B2B AI tool when the buyer has no budget line for it | M

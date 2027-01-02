@@ -1,6 +1,6 @@
 # Index
 
-23 tools, 381 tests, 7 notes.
+23 tools, 381 tests, 8 notes.
 
 ## Tools
 
@@ -64,6 +64,11 @@
 
 - **[Activation should count workspaces that reach their own data](../bi/metric-library/2026-12-26-workspace-activation.md)** (2026-12-26)  
   For an illustrative B2B analytics product, I would count matured new workspaces that run a successful query on customer data, then check whether those workspaces return.
+
+### Sector notes
+
+- **[Where can a housing finance company beat a bank?](../content/sector-notes/2027-01-02-housing-finance-hfc-vs-bank.md)** (2027-01-02)  
+  A housing finance company has a plausible niche in harder-to-serve borrowers, but its funding and operating costs must be earned back through underwriting and service.
 
 ### Tool write-ups
 
